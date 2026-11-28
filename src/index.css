@@ -1,0 +1,75 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Oswald', sans-serif;
+    --font-sans: 'Manrope', sans-serif;
+    --font-mono: 'JetBrains Mono', monospace;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: #0b0e11;
+    color: #e4ddd2;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-tabular {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Dark Carpathians matte charred-wood & forged-iron HUD surface (zero backdrop-filter for max WebGL FPS) */
+.hud-glass {
+  background-color: rgba(15, 18, 21, 0.86);
+  border: 1px solid rgba(86, 97, 108, 0.45);
+  box-shadow:
+    inset 0 1px 0 rgba(226, 219, 208, 0.06),
+    inset 0 -1px 0 rgba(0, 0, 0, 0.45),
+    0 6px 20px rgba(4, 7, 10, 0.56);
+}
+
+/* Pure CSS crystalline hypothermia frost screen-edge vignette (compositor-only opacity transitions, zero backdrop-filter) */
+.frost-vignette {
+  background:
+    radial-gradient(
+      ellipse 72% 66% at 50% 50%,
+      rgba(56, 189, 248, 0) 44%,
+      rgba(126, 174, 208, 0.18) 70%,
+      rgba(164, 206, 232, 0.38) 88%,
+      rgba(216, 238, 252, 0.62) 100%
+    ),
+    conic-gradient(
+      from 18deg at 0% 0%,
+      rgba(218, 240, 254, 0.34) 0deg,
+      rgba(148, 194, 224, 0.06) 28deg,
+      rgba(218, 240, 254, 0.28) 54deg,
+      rgba(148, 194, 224, 0) 92deg,
+      transparent 360deg
+    ),
+    conic-gradient(
+      from 198deg at 100% 100%,
+      rgba(218, 240, 254, 0.34) 0deg,
+      rgba(148, 194, 224, 0.06) 28deg,
+      rgba(218, 240, 254, 0.28) 54deg,
+      rgba(148, 194, 224, 0) 92deg,
+      transparent 360deg
+    );
+  box-shadow:
+    inset 0 0 130px rgba(20, 58, 86, 0.58),
+    inset 0 0 42px rgba(202, 230, 248, 0.48),
+    inset 0 0 14px rgba(235, 247, 255, 0.56);
+}
+
+/* Lightweight GPU-composited hypothermia desaturation veil (no backdrop-filter over WebGL) */
+.frost-desaturate {
+  background-color: rgb(146, 166, 184);
+  mix-blend-mode: saturation;
+}
